@@ -14,7 +14,7 @@ Mình thích xây dựng ứng dụng web, biến ý tưởng thành những tr�
 
 - 💻 Mình là **Web Developer**, hoạt động trên GitHub với tên **NhatTran2608**.
 - 📍 Mình ở **Sóc Trăng, Việt Nam**.
-- 🛠️ Các hoạt động gần đây của mình gắn với **TypeScript** và **JavaScript**.
+- 🛠️ Mình sử dụng **JavaScript**, **TypeScript**, **HTML**, **CSS** và có kiến thức về **C/C++**, **Python**.
 - 🌐 Mình quan tâm đến cả phần giao diện và phần xử lý phía sau của ứng dụng web.
 - 📈 Mình duy trì việc viết code và phát triển dự án thường xuyên. Bạn có thể xem lịch sử đóng góp ngay trên [trang GitHub của mình](https://github.com/NhatTran2608).
 
@@ -22,10 +22,11 @@ Mình thích xây dựng ứng dụng web, biến ý tưởng thành những tr�
 
 Mình dành thời gian phát triển các dự án web và học hỏi trong quá trình xây dựng chúng. Những dự án gần đây trên GitHub của mình có tên liên quan đến **landing page** và **VPS Control**, với các phần frontend và backend. Khi các repository này được công khai, mình sẽ cập nhật liên kết và giới thiệu chi tiết hơn tại đây.
 
-## Công nghệ xuất hiện trong các dự án gần đây
+## Kỹ năng và công nghệ
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+- **Phát triển web:** HTML, CSS, JavaScript, TypeScript
+- **Ngôn ngữ lập trình khác:** C/C++, Python
+- **Cơ sở dữ liệu:** MySQL, MongoDB
 
 ## Kết nối
 
