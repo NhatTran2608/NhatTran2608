@@ -14,6 +14,13 @@ I build web applications with a focus on usability, reliability, and long-term m
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 
+### AI
+
+![YOLO](https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logoColor=black)
+![CNN](https://img.shields.io/badge/CNN-6D28D9?style=flat-square&logoColor=white)
+![OCR](https://img.shields.io/badge/OCR-0F766E?style=flat-square&logoColor=white)
+![PhoBERT](https://img.shields.io/badge/PhoBERT-2563EB?style=flat-square&logoColor=white)
+
 ### Frontend
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -26,6 +33,7 @@ I build web applications with a focus on usability, reliability, and long-term m
 ![Ant Design](https://img.shields.io/badge/Ant%20Design-005BC4?style=flat-square&logo=antdesign&logoColor=white)
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-18181B?style=flat-square&logo=shadcnui&logoColor=white)
 ![Chart.js](https://img.shields.io/badge/Chart.js-D64565?style=flat-square&logo=chartdotjs&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 
 ### Backend and API
 
