@@ -20,6 +20,7 @@ I build web applications with a focus on usability, reliability, and long-term m
 ![CNN](https://img.shields.io/badge/CNN-6D28D9?style=flat-square&logoColor=white)
 ![OCR](https://img.shields.io/badge/OCR-0F766E?style=flat-square&logoColor=white)
 ![PhoBERT](https://img.shields.io/badge/PhoBERT-2563EB?style=flat-square&logoColor=white)
+![LLM](https://img.shields.io/badge/LLM-7C3AED?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik00IDRoMTZ2MTNIOWwtNSAzVjR6Ii8+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTcgMTBoMnYySDd6bTQgMGgydjJoLTJ6bTQgMGgydjJoLTJ6Ii8+PC9zdmc+)
 
 ### Frontend
 
