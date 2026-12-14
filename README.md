@@ -57,6 +57,8 @@ I build web applications with a focus on usability, reliability, and long-term m
 
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![LabelImg](https://img.shields.io/badge/LabelImg-3B82F6?style=flat-square&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-D94426?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-1D63ED?style=flat-square&logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
